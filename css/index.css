@@ -103,6 +103,14 @@ ul,
 ol {
     list-style: none;
 }
+button {
+    border: none;
+    background: none;
+
+    &:hover {
+        cursor: pointer; /* Se convierte en un dedo. */
+    }
+}
 
 
 /* Components */
@@ -282,7 +290,7 @@ label:not([for="acceptance"]) {
     padding: var(--size-lg);
     z-index: 10;
 
-    &:target {
+    &:active {
         display: flex;
     }
 
